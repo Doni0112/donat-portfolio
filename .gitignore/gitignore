@@ -1,0 +1,13 @@
+# Visual Studio Dateien
+.vs/
+*.vsidx
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+
+# Logs und tempor�re Dateien
+*.log
+.DS_Store
